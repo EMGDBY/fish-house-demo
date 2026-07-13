@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservation | Fish House</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Fish House logo" />
+        <span><strong>Fish House</strong><small>Premium Seafood</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="reservation.html" class="active">Reservation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="lang-toggle" id="langToggle">አማ</button>
+    </header>
+    <main class="container section grid-2">
+      <div class="section-copy">
+        <p class="eyebrow">Reserve a Table</p>
+        <h3>Book your evening with elegance.</h3>
+        <p>Share your preferred date and time and our team will confirm your reservation promptly.</p>
+      </div>
+      <form class="reservation-form card-glass" id="reservationForm">
+        <input type="text" placeholder="Full name" required />
+        <input type="tel" placeholder="Phone number" required />
+        <input type="number" min="1" max="12" placeholder="Guests" required />
+        <input type="date" required />
+        <input type="time" required />
+        <textarea rows="4" placeholder="Special request"></textarea>
+        <button class="btn btn-gold" type="submit">Reserve Table</button>
+        <p class="form-message" id="formMessage"></p>
+      </form>
+    </main>
+    <footer class="footer"><div class="container footer-bottom"><p>© 2026 Fish House. All Rights Reserved</p></div></footer>
+    <script src="js/script.js"></script>
+    <script src="js/reservation.js"></script>
+  </body>
+</html>

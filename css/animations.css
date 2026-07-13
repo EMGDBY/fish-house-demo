@@ -1,0 +1,18 @@
+@keyframes floatWave {
+  0%, 100% { transform: translateX(0) scaleX(1); }
+  50% { transform: translateX(30px) scaleX(1.03); }
+}
+
+.wave {
+  position: absolute;
+  bottom: -2px;
+  left: -10%;
+  width: 120%;
+  height: 110px;
+  border-radius: 50% 50% 0 0;
+  background: rgba(3, 43, 68, 0.6);
+  filter: blur(2px);
+  opacity: 0.85;
+  animation: floatWave 8s ease-in-out infinite;
+}
+.wave-two { bottom: 12px; opacity: 0.35; animation-duration: 12s; }

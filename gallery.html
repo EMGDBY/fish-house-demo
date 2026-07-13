@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Fish House</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Noto+Sans+Ethiopic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="index.html">
+        <img src="images/logo.svg" alt="Fish House logo" />
+        <span><strong>Fish House</strong><small>Premium Seafood</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="lang-toggle" id="langToggle">አማ</button>
+    </header>
+    <main class="container section">
+      <div class="section-heading">
+        <p class="eyebrow">Gallery</p>
+        <h3>Moments from our elegant dining experience</h3>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item" data-image="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" data-caption="Restaurant view"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=80" alt="Restaurant view" /></button>
+        <button class="gallery-item" data-image="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" data-caption="Kitchen"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" alt="Kitchen" /></button>
+        <button class="gallery-item" data-image="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" data-caption="Signature dish"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="Signature dish" /></button>
+      </div>
+    </main>
+    <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button><img src="" alt="Gallery preview" id="lightboxImage" /><p id="lightboxCaption"></p></div>
+    <footer class="footer"><div class="container footer-bottom"><p>© 2026 Fish House. All Rights Reserved</p></div></footer>
+    <script src="js/script.js"></script>
+    <script src="js/gallery.js"></script>
+  </body>
+</html>
